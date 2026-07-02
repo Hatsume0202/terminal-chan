@@ -1,0 +1,2 @@
+# Terminal-Chan 依赖
+colorama>=0.4.6
